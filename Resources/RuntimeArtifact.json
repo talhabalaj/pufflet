@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "wine-11.0-dxmt-3",
-  "url": "https://github.com/talhabalaj/pufflet/releases/download/runtime-wine-11.0-dxmt-3/PuffletRuntime-wine-11.0-dxmt-3.tar.xz",
-  "sha256": "9d8a60473e0461289243a49630152495e8a2d80ac23f2421b5fb29610d23cb49",
-  "sizeBytes": 240600496,
-  "expandedSizeBytes": 1203100647,
+  "version": "wine-11.0-dxmt-4",
+  "url": "https://github.com/talhabalaj/pufflet/releases/download/runtime-wine-11.0-dxmt-4/PuffletRuntime-wine-11.0-dxmt-4.tar.xz",
+  "sha256": "5d968699f181fef2a66f42223e4ca8f71f695d1a07e93268ceffd745a359fa8f",
+  "sizeBytes": 240654396,
+  "expandedSizeBytes": 1203100695,
   "bundleName": "PuffletRuntime.app",
   "teamIdentifier": "W7TT249CUU"
 }

@@ -9,9 +9,9 @@ mkdir "$stage/.bootstrap-lock" 2>/dev/null || { echo "Another runtime bootstrap 
 trap 'rmdir "$stage/.bootstrap-lock"' EXIT
 # Unsigned runtime built from source by https://github.com/talhabalaj/pufflet-runtime CI
 # (CrossOver Wine + our patches, DXMT, libraries). package-runtime.sh signs it.
-tag=wine-11.0-dxmt-3
+tag=wine-11.0-dxmt-4
 url="https://github.com/talhabalaj/pufflet-runtime/releases/download/$tag/pufflet-runtime-$tag.tar.xz"
-sha=e506ca4b0c38a864e4fd0cafb902dc3fd9795990dad52dba4c79981947f38f4c
+sha=861e76e02e4541236766b83c064a9b9b43f908aaec9032c11fac9d0a15a83d54
 curl --fail --location --silent --show-error --retry 3 "$url" -o "$stage/runtime.download"
 printf '%s  %s\n' "$sha" "$stage/runtime.download" | shasum -a 256 -c -
 rm -rf "$stage/extract" && mkdir "$stage/extract"

@@ -3,7 +3,7 @@ set -euo pipefail
 
 mode="${1:?Use prepare SOURCE_APP OUTPUT_DIR or finalize OUTPUT_DIR}"
 repo_root="$(cd "$(dirname "$0")/../.." && pwd)"
-version=wine-11.0-dxmt-3
+version=wine-11.0-dxmt-4
 identity="${RUNTIME_SIGN_IDENTITY:-Developer ID Application: Talha Balaj (W7TT249CUU)}"
 
 case "$mode" in
@@ -39,7 +39,7 @@ import plistlib,sys
 with open(sys.argv[1], 'wb') as file:
     plistlib.dump(dict(CFBundleIdentifier='me.balaj.Pufflet.Runtime', CFBundleExecutable='PuffletRuntime',
         CFBundleName='PuffletRuntime', CFBundlePackageType='APPL', CFBundleShortVersionString='11.0',
-        CFBundleVersion='3', LSMinimumSystemVersion='26.0', LSUIElement=True), file)
+        CFBundleVersion='4', LSMinimumSystemVersion='26.0', LSUIElement=True), file)
 PY
   EXPANDED_CODE_SIGN_IDENTITY="$identity" CONFIGURATION=Release python3 "$repo_root/Runtime/sign-runtime.py" "$app/Contents"
   codesign --force --sign "$identity" --options runtime --timestamp "$app"
